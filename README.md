@@ -1,4 +1,10 @@
-📈 Trader Behavior vs Market Sentiment (Fear–Greed Analysis)
+# 📈 Trader Behavior vs Market Sentiment (Fear–Greed Analysis)
+
+🚀 **Live Dashboard:**  
+👉 https://trader-behavior-market-sentiment-analysis.streamlit.app/
+
+This project analyzes how **Bitcoin market sentiment influences trader behavior and performance** using historical trading data from Hyperliquid and the Bitcoin Fear–Greed Index.
+
 Overview
 
 This project investigates how Bitcoin market sentiment influences trader behavior and trading performance. By combining the Bitcoin Fear–Greed Index with historical execution data from Hyperliquid, the analysis explores how traders react during different sentiment regimes such as Fear, Extreme Fear, Greed, and Extreme Greed.
