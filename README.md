@@ -209,6 +209,41 @@ trader-sentiment-analytics-dashboard/
 ├── historical_data.csv
 ├──merged_trader_sentiment_analusis.csv
 ```
+## Confusion Matrix Interpretation
+
+The confusion matrix evaluates how well the model predicts trader behavior.
+
+| | Predicted 0 | Predicted 1 |
+|---|---|---|
+| Actual 0 | 72 | 105 |
+| Actual 1 | 62 | 230 |
+
+### Key Observations
+
+• **True Positives (230)**  
+The model correctly identified 230 instances of positive trader behavior.
+
+• **True Negatives (72)**  
+The model correctly predicted 72 cases where the trader behavior was negative.
+
+• **False Positives (105)**  
+The model predicted positive trader behavior when it was actually negative.
+
+• **False Negatives (62)**  
+The model predicted negative behavior when it was actually positive.
+
+### Insight
+
+The model performs **significantly better at predicting Class 1 than Class 0**.  
+This may indicate **class imbalance in the dataset**, as Class 1 appears more frequently.
+
+The relatively high number of **false positives (105)** suggests the model sometimes over-predicts positive trader behavior.
+
+Overall, the model demonstrates moderate predictive capability with room for improvement through:
+
+- Feature engineering
+- Hyperparameter tuning
+- Dataset balancing techniques
 
 🚀 Running the Project
 Install dependencies
